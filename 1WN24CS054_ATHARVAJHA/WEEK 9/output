@@ -1,0 +1,7 @@
+~food(x) V likes(John, x)  +  ~likes(John, Peanuts)  =>  ~food(Peanuts)   {'x': 'Peanuts'}
+~eats(y, z) V killed(y) V food(z)  +  eats(Anil, Peanuts)  =>  killed(Anil) V food(Peanuts)   {'y': 'Anil', 'z': 'Peanuts'}
+alive(Anil)  +  ~alive(k) V ~killed(k)  =>  ~killed(Anil)   {'k': 'Anil'}
+killed(Anil) V food(Peanuts)  +  ~killed(Anil)  =>  food(Peanuts)   {}
+~food(Peanuts)  +  food(Peanuts)  =>  { }   {}
+Proved: True
+Atharva Jha 1WN24CS054
