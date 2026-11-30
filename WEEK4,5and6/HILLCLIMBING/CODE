@@ -133,6 +133,8 @@ def main():
 
     print("\nFinal Chessboard:")
     printBoard(result)
+    print("Atharva Jha")
+    print("1WN24CS054")
 
 
 main()
