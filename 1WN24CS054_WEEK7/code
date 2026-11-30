@@ -98,3 +98,4 @@ else:
     for var, value in result.items():
         print(var, "=", apply_substitution(value, result))
     print("Unified Expression:", apply_substitution(e1, result))
+print("Atharva Jha 1WN24CS054")
